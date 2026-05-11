@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1085878052154",
+    "project_id": "mi-app-pokemon-81c2f",
+    "storage_bucket": "mi-app-pokemon-81c2f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1085878052154:android:1c54df5329301b8ee81c03",
+        "android_client_info": {
+          "package_name": "com.example.mi_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAW7_hyvjsXh_DeGdnpzjzd4A8b-7kWFTo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
